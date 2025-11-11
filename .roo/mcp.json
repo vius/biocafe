@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "apifox": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "apifox-mcp-server@latest",
+        "--project=5317676"
+      ],
+      "env": {
+        "APIFOX_ACCESS_TOKEN": "APS-YorjPeAga9KegWYtirzGISI0SOmXckIB"
+      },
+      "alwaysAllow": [
+        "read_project_oas_ksjd34",
+        "read_project_oas_ref_resources_ksjd34",
+        "refresh_project_oas_ksjd34",
+        "read_project_oas_ulicpr",
+        "read_project_oas_ref_resources_ulicpr",
+        "refresh_project_oas_ulicpr"
+      ]
+    }
+  }
+}

@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  background-color: #eef1f5;
+  min-width: 1200px;
+}
+
+.page-container{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 16px 24px;
+  border-radius: 5px;
+  gap: 12px;
+}
+.page-container .header{
+  border-bottom: 1px solid #f1f4f9;
+}
+
+.base-form  .el-form-item{
+  min-width: 180px;
+}
+.base-form  .el-form-item .el-form-item__label{
+  /* width: 80px */
+}
+
+.stop-article-message-box {
+  min-width: 450px!important;
+  max-width: 500px;
+}
+
+.stop-article-message-box .content p span{
+  display: inline-block;
+  min-width: 18px;
+}
+.el-table__body tbody tr td .cell{
+  overflow : hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+}
+
+.move-icon{
+  cursor: grab;
+}

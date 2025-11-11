@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+	background-color: #f7f7f7;
+	color: #333333;
+}
+
+page,
+#app.taro_router .taro_page {
+	background-color: #f7f7f7;
+	font-family: PingFang SC, PingFang SC;
+	font-weight: 400;
+	font-size: 0;
+	--theme-color: #34acb9;
+	color: #333333;
+	--nut-primary-color: #34acb9;
+	--nut-tabs-horizontal-tab-line-color: linear-gradient(
+		90deg,
+		var(--nut-primary-color) 0%,
+		rgba(52, 172, 185, 0.15) 100%
+	);
+	--nut-tabs-titles-item-active-color: #34acb9;
+	--nut-input-disabled-color: #454545;
+	--nut-textarea-disabled-color: #454545;
+	--nut-menu-item-content-max-height: 800px;
+	--nut-tag-font-size: 13px;
+}
+
+page view {
+	font-size: 12px;
+}
+
+.sub-title {
+	height: 17px;
+	font-weight: 600;
+	font-size: 17px;
+	line-height: 17px;
+}
+.title-2 {
+	font-weight: 500;
+	font-size: 15px;
+	line-height: 16px;
+}
+.tilte-3 {
+	font-weight: 500;
+	font-size: 14px;
+}
+
+.title-4 {
+	font-weight: 400;
+	font-size: 12px;
+	color: #666666;
+}
+
+.title-5 {
+	font-weight: 400;
+	font-size: 11px;
+	color: #999999;
+	line-height: 19px;
+}
+.title-6 {
+	font-weight: 400;
+	font-size: 11px;
+	color: #b2afaf;
+	line-height: 19px;
+}
+
+.list-item-text {
+	font-size: 14px;
+	font-weight: 500;
+	display: flex;
+	padding: 18px 0;
+	line-height: 14px;
+	/* border-bottom: 1px solid #F5F5F5; */
+}
+.list-item-text .label {
+	color: #999999;
+	margin-right: 20px;
+}
+
+.list-item-text .text {
+	flex: 1;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.button-1 {
+	padding: 12px 38px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	border-radius: 23px 23px 23px 23px;
+	font-weight: 600;
+	font-size: 15px;
+	flex-grow: 0;
+	align-self: baseline;
+}
+.button-1-light {
+	border: 1px solid #34acb9;
+	background-color: white;
+	color: #34acb9;
+}
+.button-1-primary {
+	background: linear-gradient(90deg, #57d3df 0%, #31a8b5 100%);
+	color: white;
+}
+.button-2 {
+	padding: 8px 12px;
+	font-size: 13px;
+	line-height: 15px;
+	border-radius: 16px;
+}
+.button-5 {
+	height: 24px;
+	display: inline-block;
+	background: #ffffff;
+	border-radius: 4px 4px 4px 4px;
+	border: 1px solid #34acb9;
+	font-size: 11px;
+	color: #34acb9;
+	line-height: 24px;
+	text-align: center;
+	padding: 0 6px;
+}
+
+.text-section {
+	font-family: PingFang SC, PingFang SC;
+	font-weight: 400;
+	font-size: 13px;
+	color: #333333;
+	line-height: 17px;
+	text-align: left;
+	font-style: normal;
+	text-transform: none;
+	overflow: hidden;
+	margin-top: 6px;
+	height: 35px;
+}
+
+.btn-default {
+	padding: 4px 12px;
+	font-size: 14px;
+	color: #192234;
+	background-color: #f5f5f5;
+	border: none;
+	border-radius: 4px;
+}

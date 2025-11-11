@@ -1,0 +1,13 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "生物咖啡茶",
+  "description": "demo",
+  "appid": "wx0f8751d5df48c210",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "postcss": false,
+    "minified": false
+  },
+  "compileType": "miniprogram"
+}

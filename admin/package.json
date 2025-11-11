@@ -1,0 +1,42 @@
+{
+  "name": "admin00",
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --mode development",
+    "build:beta": "vite build --mode beta",
+    "build": "vite build --mode release",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.0.9",
+    "@vueuse/core": "^11.1.0",
+    "@vueuse/router": "^11.1.0",
+    "axios": "0.21.1",
+    "crypto-js": "^4.2.0",
+    "dayjs": "^1.11.13",
+    "element-plus": "^2.2.17",
+    "js-md5": "^0.7.3",
+    "less": "^4.2.0",
+    "lodash-es": "^4.17.21",
+    "sortablejs": "^1.15.6",
+    "unplugin-vue-components": "^0.22.7",
+    "vite": "^5.4.8",
+    "vite-plugin-mcp": "^0.1.0",
+    "vue": "^3.2.39",
+    "vue-router": "^4.1.5",
+    "wangeditor": "^4.6.15"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "2.3.3",
+    "@vue/compiler-sfc": "3.0.5",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "sass": "^1.54.9",
+    "tailwindcss": "^3.4.13",
+    "unplugin-auto-import": "^0.11.2",
+    "unplugin-element-plus": "^0.4.1",
+    "vite-plugin-babel-import": "2.0.2",
+    "vite-plugin-vue-mcp": "^0.3.2"
+  }
+}

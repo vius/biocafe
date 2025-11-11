@@ -1,0 +1,1 @@
+const t="/admin/config";var a=(s=>(s.list=`${t}/list`,s.updateStatusConfig=`${t}/updatesubconfig`,s.addsubconfig=`${t}/addsubconfig`,s.updatestatussubconfig=`${t}/updatestatussubconfig`,s))(a||{});export{a as A};
